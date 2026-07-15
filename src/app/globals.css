@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-fraunces: "Fraunces", serif;
+  --font-instrument: "Instrument Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: #f7f5f0;
+  color: #101c2e;
+}
+
+::selection {
+  background: #2d6f73;
+  color: #f7f5f0;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #2d6f73;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+a,
+button {
+  outline: none;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #2d6f73;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: #101c2e;
+  color: #f7f5f0;
+  padding: 12px 20px;
+  border-radius: 0 0 8px 0;
+}
+.skip-link:focus {
+  left: 0;
+}
+
+.weave-bg {
+  background-image: linear-gradient(45deg, rgba(16, 28, 46, 0.035) 25%, transparent 25%, transparent 75%, rgba(16, 28, 46, 0.035) 75%),
+    linear-gradient(45deg, rgba(16, 28, 46, 0.035) 25%, transparent 25%, transparent 75%, rgba(16, 28, 46, 0.035) 75%);
+  background-size: 14px 14px;
+  background-position: 0 0, 7px 7px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
